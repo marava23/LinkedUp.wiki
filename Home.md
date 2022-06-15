@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/90915454/173712047-08602505-c625-4cc7-9c2c-62f9229d11a0.png)
+![image](https://user-images.githubusercontent.com/90915454/173717349-8c7b8640-b2a0-4fc4-bff3-7f70d4c77f9e.png)
 (sema tabela koje su koriscene za sada)
 Zamisljena realizacija drustvene mreze sa product placment algoritmom, za sada realizovano samo na nivou klasicnog bloga.
 Code first pristup baza podataka sa konfiguracijama. Endpoit sa crudovima i validacijom za svaku funckionalnost projekta. Za svaki prikaz entiteta je obezbedjena paginacija i filtriranje po jednom ili vise parametara. Svaki endpoint vraca odgovarajuci statusni kod. Autorizacija korisnika uradjena preko JWT tokena, pristup endpointima u odnosu na ulogu.
